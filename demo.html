@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Green World</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+
+    body{
+      background:#f4fff7;
+      font-family:Arial;
+    }
+
+    /* HERO */
+
+    .hero{
+      height:90vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1470&auto=format&fit=crop');
+
+      background-size:cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero h1{
+      font-size:4rem;
+      font-weight:bold;
+    }
+
+    /* CARDS */
+
+    .card{
+      border:none;
+      border-radius:20px;
+      transition:0.4s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    /* CONTACT */
+
+    .contact{
+      background:white;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    footer{
+      background:#198754;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="bi bi-globe"></i> GreenWorld
+    </a>
+
+    <!-- TOGGLE BUTTON -->
+
+    <button class="navbar-toggler"
+      data-bs-toggle="collapse"
+      data-bs-target="#menu">
+
+      <span class="navbar-toggler-icon"></span>
+
+    </button>
+
+    <!-- COLLAPSE MENU -->
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <div>
+
+    <h1>Save Earth 🌍</h1>
+
+    <p class="mb-4">
+      Interactive Bootstrap Website
+    </p>
+
+    <!-- BUTTONS -->
+
+    <button class="btn btn-primary me-2">
+      Explore
+    </button>
+
+    <button class="btn btn-outline-success me-2">
+      Learn More
+    </button>
+
+    <button class="btn btn-dark">
+      Donate
+    </button>
+
+  </div>
+
+</section>
+
+<!-- ALERT -->
+
+<div class="container mt-4">
+
+  <div class="alert alert-success alert-dismissible fade show">
+
+    🌱 Welcome to GreenWorld Website!
+
+    <button class="btn-close"
+      data-bs-dismiss="alert">
+    </button>
+
+  </div>
+
+</div>
+
+<!-- CARDS -->
+
+<div class="container my-5">
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+
+      <div class="card p-4 text-center">
+
+        <i class="bi bi-tree-fill display-1 text-success"></i>
+
+        <h3>Plant Trees</h3>
+
+        <p>Plant more trees to reduce pollution.</p>
+
+      </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+      <div class="card p-4 text-center">
+
+        <i class="bi bi-droplet-fill display-1 text-primary"></i>
+
+        <h3>Save Water</h3>
+
+        <p>Water conservation helps future generations.</p>
+
+      </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+      <div class="card p-4 text-center">
+
+        <i class="bi bi-recycle display-1 text-dark"></i>
+
+        <h3>Recycle</h3>
+
+        <p>Recycling reduces environmental damage.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- CONTACT FORM -->
+
+<div class="container mb-5">
+
+  <div class="contact">
+
+    <h2 class="text-center text-success mb-4">
+      Contact Us
+    </h2>
+
+    <form id="form">
+
+      <div class="mb-3">
+
+        <label class="form-label">
+          Name
+        </label>
+
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Enter name">
+
+      </div>
+
+      <div class="mb-3">
+
+        <label class="form-label">
+          Email
+        </label>
+
+        <input
+          type="email"
+          class="form-control"
+          placeholder="Enter email">
+
+      </div>
+
+      <div class="mb-3">
+
+        <label class="form-label">
+          Message
+        </label>
+
+        <textarea
+          class="form-control"
+          rows="4"
+          placeholder="Enter message"></textarea>
+
+      </div>
+
+      <button class="btn btn-success w-100">
+        Send Message
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p>
+    © 2026 GreenWorld | Bootstrap Project
+  </p>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- SIMPLE JS -->
+
+<script>
+
+  document
+  .getElementById("form")
+  .addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("Message Sent Successfully!");
+
+  });
+
+</script>
+
+</body>
+</html>
